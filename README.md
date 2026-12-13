@@ -36,7 +36,7 @@ sql-data-warehouse-project/
 
 O projeto segue a **Medallion Architecture**, organizando o processamento dos dados em três camadas: Bronze, Silver e Gold.
 
-![Data Architecture](docs/data_architecture.png)
+![Data Architecture](docs/arquitetura_do_projeto.png)
 
 1. **Bronze Layer:** armazena os dados brutos, preservando sua estrutura original. Os arquivos CSV dos sistemas CRM e ERP são carregados para o SQL Server.
 2. **Silver Layer:** realiza processos de limpeza, padronização, tratamento de inconsistências e integração dos dados.
